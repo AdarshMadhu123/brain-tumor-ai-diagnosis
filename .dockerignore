@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+database/*.db
+test_image.jpg
